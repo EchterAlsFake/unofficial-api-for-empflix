@@ -1,3 +1,10 @@
+# 2.1.0
+
+- Connect with a signed-in EMPFlix browser cookie jar or a cookie mapping.
+- Read Watch Later, History, Liked Videos and Favorite Videos as separate lists.
+- Browse playlist contents and subscribed creators’ public uploads.
+- Keep private session cookies isolated from public media requests and downloads.
+
 # 2.0.0
 
 Release 2.0.0
